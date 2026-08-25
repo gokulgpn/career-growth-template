@@ -63,6 +63,21 @@ Open Claude Code in the folder and paste in a real job description. Say
 something like "new job came in, [paste]" — that's the trigger for the intake
 procedure in Section 2 of `CLAUDE.md`.
 
+## Tips
+
+- **Getting a better-fitting CV or cover letter draft:** if you've already been
+  discussing the role, the company, or your angle with another LLM (ChatGPT,
+  Gemini, etc.) before bringing it here, export or copy that full conversation
+  and paste it to Claude along with the job description. Claude drafts from
+  whatever context it's given, so handing over the earlier discussion (not just
+  a summary of it) means the draft reflects the actual nuance you already
+  worked out, not a generic first pass.
+- **Iterating on a draft that's close but not quite right:** don't just say "make
+  it better." Paste back the specific feedback (yours, a mentor's, or another
+  LLM's) or the relevant chat excerpt, and ask Claude to revise against that.
+  Concrete input produces a concrete edit; vague instructions produce a vague
+  rewrite.
+
 ## Notes
 
 - This template assumes Claude Code (or another agent with file read/write and,
