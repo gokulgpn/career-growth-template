@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily GIS Job Fit"
+  short_description: "Find and rank GIS jobs against real history"
+  default_prompt: "Use $find-fit-gis-jobs to search today’s GIS jobs, verify each full posting against my CV and application history, and save a ranked shortlist."

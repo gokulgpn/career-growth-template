@@ -1,0 +1,18 @@
+{
+  "timezone": "[your timezone, e.g. Europe/Berlin]",
+  "schedule": "daily 08:00",
+  "tracks": {
+    "DE": {
+      "locations": ["[your target cities/regions]"],
+      "keywords": ["GIS Analyst", "GIS Specialist", "Geospatial Analyst", "GIS Developer"]
+    },
+    "INT": {
+      "locations": ["[other target regions]"],
+      "keywords": ["GIS Analyst", "Geospatial Analyst", "GIS Developer"]
+    }
+  },
+  "priority_terms": ["[your core tools, e.g. QGIS, ArcGIS, PostGIS, Python, FME]"],
+  "exclude_terms": ["senior manager", "director", "10+ years"],
+  "sources": ["LinkedIn public listings", "Indeed public listings", "employer career pages"],
+  "output_directory": "05_Job_Search_Agent/digests"
+}
